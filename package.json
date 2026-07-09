@@ -1,0 +1,21 @@
+{
+  "name": "stick-fight-party",
+  "version": "1.0.0",
+  "description": "A multiplayer stickman battle arena game with gun-based combat system",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'Please run npm run dev in specific subdirectories'",
+    "build": "echo 'Please run npm run build in specific subdirectories'"
+  },
+  "keywords": [
+    "game",
+    "stickman",
+    "multiplayer",
+    "websocket",
+    "pixijs",
+    "react",
+    "typescript"
+  ],
+  "author": "Stick Fight Party Contributors",
+  "license": "MIT"
+}
