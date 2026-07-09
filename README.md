@@ -140,6 +140,9 @@ npm run dev
 - Create a room
 - Open mobile client: http://localhost:5174 (on another device/browser)
 - Enter room code to join
+- If you don't want to deploy it yourself, I've already deployed it for you. You can play by visiting the following URL.
+- pc：https://wy2398.icu/pc/
+- mobile：https://wy2398.icu/m/
 
 ## 🎯 How to Play
 
